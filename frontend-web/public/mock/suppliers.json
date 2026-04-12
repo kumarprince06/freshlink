@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "s1",
+      "name": "Green Valley Farms",
+      "email": "contact@greenvalley.com",
+      "category": "Vegetables",
+      "contact": { "name": "Tom Reed", "phone": "+1 555-0101" },
+      "products": 45,
+      "rating": 4.8,
+      "status": "Active"
+    },
+    {
+      "id": "s2",
+      "name": "Sunrise Orchards",
+      "email": "hello@sunriseorchards.com",
+      "category": "Fruits",
+      "contact": { "name": "Lisa Park", "phone": "+1 555-0102" },
+      "products": 32,
+      "rating": 4.6,
+      "status": "Active"
+    },
+    {
+      "id": "s3",
+      "name": "Ocean Catch Co.",
+      "email": "sales@oceancatch.com",
+      "category": "Fish",
+      "contact": { "name": "Mark Stone", "phone": "+1 555-0103" },
+      "products": 28,
+      "rating": 4.9,
+      "status": "Inactive"
+    }
+  ]
+}

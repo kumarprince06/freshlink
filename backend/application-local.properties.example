@@ -1,0 +1,8 @@
+# Copy to application-local.properties (same folder) and set your Gmail app password.
+# application-local.properties is gitignored — do not commit it.
+#
+#   cp application-local.properties.example application-local.properties
+#
+# Then edit application-local.properties and set the line below (no quotes).
+
+spring.mail.password=ibofagdpgxlnstwo

@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "id": "FL2345",
+      "customer": { "name": "John Smith", "email": "john@example.com" },
+      "items": 3,
+      "amount": 2499,
+      "status": "Delivered",
+      "date": "2026-04-11T10:10:00",
+      "relativeTime": "2 min ago"
+    },
+    {
+      "id": "FL2346",
+      "customer": { "name": "Sarah Johnson", "email": "sarah@example.com" },
+      "items": 2,
+      "amount": 3779,
+      "status": "In Transit",
+      "date": "2026-04-11T09:45:00",
+      "relativeTime": "15 min ago"
+    },
+    {
+      "id": "FL2347",
+      "customer": { "name": "Mike Chen", "email": "mike@example.com" },
+      "items": 5,
+      "amount": 6499,
+      "status": "Processing",
+      "date": "2026-04-11T08:20:00",
+      "relativeTime": "1 hr ago"
+    },
+    {
+      "id": "FL2348",
+      "customer": { "name": "Emma Wilson", "email": "emma@example.com" },
+      "items": 1,
+      "amount": 1079,
+      "status": "Cancelled",
+      "date": "2026-04-10T16:00:00",
+      "relativeTime": "Yesterday"
+    },
+    {
+      "id": "FL2349",
+      "customer": { "name": "David Lee", "email": "david@example.com" },
+      "items": 4,
+      "amount": 4316,
+      "status": "Delivered",
+      "date": "2026-04-10T14:30:00",
+      "relativeTime": "Yesterday"
+    },
+    {
+      "id": "FL2350",
+      "customer": { "name": "Anna Brown", "email": "anna@example.com" },
+      "items": 2,
+      "amount": 2775,
+      "status": "In Transit",
+      "date": "2026-04-10T11:00:00",
+      "relativeTime": "Yesterday"
+    }
+  ],
+  "total": 1234
+}

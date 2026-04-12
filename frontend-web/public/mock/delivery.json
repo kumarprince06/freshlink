@@ -1,0 +1,58 @@
+{
+  "drivers": [
+    {
+      "id": "d1",
+      "name": "Alex Driver",
+      "initials": "AD",
+      "online": true,
+      "deliveriesToday": 8,
+      "rating": 4.9,
+      "earnings": 10334,
+      "busy": true,
+      "currentOrderId": "FL2345"
+    },
+    {
+      "id": "d2",
+      "name": "Sam Rivera",
+      "initials": "SR",
+      "online": true,
+      "deliveriesToday": 5,
+      "rating": 4.7,
+      "earnings": 8134,
+      "busy": false
+    },
+    {
+      "id": "d3",
+      "name": "Jordan Lee",
+      "initials": "JL",
+      "online": false,
+      "deliveriesToday": 3,
+      "rating": 4.8,
+      "earnings": 5997,
+      "busy": false
+    }
+  ],
+  "pending": [
+    {
+      "id": "FL2346",
+      "customer": "Mike Chen",
+      "amount": 3175,
+      "address": "742 Evergreen Terrace, Brooklyn",
+      "distanceKm": 1.8
+    },
+    {
+      "id": "FL2347",
+      "customer": "Sarah Johnson",
+      "amount": 1834,
+      "address": "88 Oak Ave, Queens",
+      "distanceKm": 3.2
+    },
+    {
+      "id": "FL2348",
+      "customer": "Emma Wilson",
+      "amount": 4482,
+      "address": "15 Pine St, Manhattan",
+      "distanceKm": 0.9
+    }
+  ]
+}

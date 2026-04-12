@@ -1,0 +1,41 @@
+{
+  "summary": {
+    "totalProducts": 245,
+    "lowStock": 12,
+    "outOfStock": 5
+  },
+  "lowStock": [
+    {
+      "id": "l1",
+      "name": "Fresh Salmon",
+      "category": "Fish",
+      "stock": 45,
+      "minStock": 50,
+      "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=200&q=80"
+    },
+    {
+      "id": "l2",
+      "name": "Organic Spinach",
+      "category": "Vegetables",
+      "stock": 18,
+      "minStock": 30,
+      "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=200&q=80"
+    }
+  ],
+  "outOfStock": [
+    {
+      "id": "o1",
+      "name": "Red Potatoes",
+      "category": "Vegetables",
+      "lastRestocked": "2 days ago",
+      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=200&q=80"
+    },
+    {
+      "id": "o2",
+      "name": "Premium Beef",
+      "category": "Meat",
+      "lastRestocked": "5 days ago",
+      "image": "https://images.unsplash.com/photo-1603048297172-c92544798d5a?w=200&q=80"
+    }
+  ]
+}

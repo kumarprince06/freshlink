@@ -1,0 +1,54 @@
+{
+  "stats": [
+    { "label": "Total Revenue", "value": "₹2,75,56,000", "icon": "dollar" },
+    { "label": "Total Orders", "value": "3,320", "icon": "inbox" },
+    { "label": "Total Customers", "value": "8,542", "icon": "users" },
+    { "label": "Avg. Order Value", "value": "₹8,320", "icon": "trend" }
+  ],
+  "trend": [
+    { "month": "Jan", "sales": 3486000, "orders": 420 },
+    { "month": "Feb", "sales": 3984000, "orders": 480 },
+    { "month": "Mar", "sales": 4316000, "orders": 510 },
+    { "month": "Apr", "sales": 5063000, "orders": 590 },
+    { "month": "May", "sales": 5810000, "orders": 650 },
+    { "month": "Jun", "sales": 6474000, "orders": 720 }
+  ],
+  "categoryPie": [
+    { "name": "Vegetables", "value": 40, "fill": "#22c55e" },
+    { "name": "Fruits", "value": 28, "fill": "#f97316" },
+    { "name": "Fish", "value": 18, "fill": "#3b82f6" },
+    { "name": "Meat", "value": 14, "fill": "#ef4444" }
+  ],
+  "topProducts": [
+    {
+      "name": "Fresh Broccoli",
+      "units": 1245,
+      "revenue": 411500,
+      "trend": 12
+    },
+    {
+      "name": "Organic Oranges",
+      "units": 980,
+      "revenue": 325360,
+      "trend": 8
+    },
+    {
+      "name": "Fresh Salmon",
+      "units": 640,
+      "revenue": 958400,
+      "trend": 15
+    },
+    {
+      "name": "Premium Beef",
+      "units": 420,
+      "revenue": 881580,
+      "trend": 5
+    },
+    {
+      "name": "Red Potatoes",
+      "units": 890,
+      "revenue": 177110,
+      "trend": 10
+    }
+  ]
+}
